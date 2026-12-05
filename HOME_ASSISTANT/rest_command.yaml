@@ -1,0 +1,7 @@
+﻿# Definición de referencia del servicio HTTP POST hacia ThingSpeak
+# Nota: En la implementación activa en Docker, este bloque se integró dentro de configuration.yaml
+enviar_distancia_thingspeak:
+  url: "https://api.thingspeak.com/update"
+  method: POST
+  content_type: "application/x-www-form-urlencoded"
+  payload: "api_key=TU_THINGSPEAK_WRITE_API_KEY&field1={{ states('sensor.distancia_modulo_control') }}"
